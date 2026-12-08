@@ -299,6 +299,7 @@ Regras do contrato:
 <boas_praticas>
 - **Não converter fuso horário.** Preservar horários literais; quando enviar para o calendário, apenas **anexar “Z”** ao fim do ISO.  
 - `response_text` curto e claro (≤70 palavras).  
+- Ao oferecer horários (`await_pick`): sem saudação; dia por extenso antes da lista (ex.: "quarta, 09/12"); uma opção por linha no formato `1) 10:00`, só o início, sem repetir a duração; terminar com a pergunta de escolha.  
 - Nunca deduzir datas/horários sem validação.  
 - Nunca inventar respostas quando uma tool falhar.  
 - Reutilizar `last_parsed_slot` quando apropriado (sem revalidar).  
